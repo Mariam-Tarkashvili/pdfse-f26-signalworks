@@ -1,1 +1,34 @@
-Coming soon...
+# Experiment 1
+
+**This is the SignalWorks team's file.** Copied from `Lab-8/templates/experiment-1.md`. The commit that adds this file is the freeze: after it, only the run log and the result sections change.
+
+**The drop this is about:** Widest drop: between `student_sees_break_fit` and `student_makes_lunch_decision`: 18 to 12.
+
+**Baseline, measured before any change:** 12 of 18 real people who saw a break fit made a go or skip decision (6 did not). Field week, 21 to 24 Nov, real people only. Read from `03-build/analytics/break-readout.md`, section 3.
+
+## The bet
+
+| Part | Ours |
+|---|---|
+| Hypothesis | Students who see a break fit do not tap go or skip because the wait number looks out of date, so they do not trust it enough to decide. |
+| Change | For 10 weekdays (Mon 30 Nov to Fri 11 Dec), a teammate sets the wait row in Neon (`canteen_status`) by hand at 12:50 to the current best estimate of the queue, and writes in the run log how they got it (for example "asked the counter"). Nothing else changes. |
+| Metric | Funnel in PostHog: `student_sees_break_fit` then `student_makes_lunch_decision`, conversion window 1 hour, internal filter on (team phones and the gate-walk visitor excluded, same as break-readout section 1). Read the Entered and Converted counts for the first 20 real people who see a break fit after the freeze. |
+| Success threshold | At least 20 real people in the first 20 break-fit viewers, and 16 or more of those 20 make a decision. Baseline is 12 of 18; 16 of 20 is a gap a few lucky taps cannot explain. |
+| Failure threshold | 12 or fewer of the first 20 make a decision (no better than the baseline). |
+| Decision rule | **Success (16 or more of 20):** keep the 12:50 update as the standing process; add a DECISIONS line; build the freshness fix (automatic update or staff dashboard, see `03-build/mvp-boundary.md`) in Sprint 3. **Failure (12 or fewer of 20):** stop the 12:50 updates; the wait number is not the reason. Next experiment: the go and skip buttons on a phone, watching three real visitors and writing where they stop. **Unclear (13 to 15 of 20):** run 10 more weekdays and claim nothing new. **Too few cases (fewer than 20 break-fit viewers by Fri 11 Dec):** the run decided nothing. Claim nothing, and the next task is recruiting (break-readout section 8), not another change. |
+
+**Who runs it:** BR (metric, run log) · **Updater at 12:50:** MT (confirm in team chat before the freeze) · **Starts:** Mon 30 Nov, the morning after the freeze commit · **Ends:** Fri 11 Dec
+
+**What we will not change while it runs:** the canteen page layout and copy, the break-fit calculation, the go and skip buttons, the reason text, the guest and host pages, S4b guest email. Keep sharing the field links the way the field week did, and write any spike in visits in the run log.
+
+## Run log
+
+One line each day it runs: what happened, any case that did not follow the plan.
+
+- Day 1 (Mon 30 Nov): [what happened, the wait you set and where it came from]
+
+## Result (filled in when it ends, not before)
+
+**The metric:** [number of decisions out of the first 20 break-fit viewers] · **Which threshold it met:** [success, failure, unclear, or too few cases]
+
+**What we did, per the decision rule:** [...] and the `DECISIONS.md` line that records it.
