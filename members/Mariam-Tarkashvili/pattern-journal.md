@@ -42,3 +42,7 @@ I wrote the MVP boundary from the five journey steps Beka had first sketched in 
 I made every go/skip tap save to the database before the event fires, so the two counts can be compared, and added a `?team=1` flag so our own phones can be filtered out. I set PostHog's internal filter on every tile and added the funnel and retention tiles. I missed Beka's walk live, so I found it afterwards in PostHog Activity by his visitor id, then counted the same six minutes in Neon: 1 and 1, and the gate passed. Beyond my lane, I split the Lab 7 work, keeping the PostHog and deploy tasks for myself. `03-build/analytics/event-schema.md`, `03-build/sprints/sprint-2.md`
 
 **DECISIONS.md:** Wk7 · Gate passed (owner: MT)
+
+## Week 8 · Counts before conclusions
+
+I read our field week from the data: 15 go or skip decisions from 12 people, against the 5 we predicted, and PostHog and the database matched at 15 and 15. The widest drop was between seeing the break fit and tapping, 18 to 12, which became the baseline for Beka's Experiment 1. Beyond my lane, I split the Lab 8 work between the three of us and fixed two errors in the team's files: a DECISIONS line out of order and a field-table funnel that counted more people at step two than were sent the link. Luka wrote the claims, what changes, and who is next; Beka wrote the experiment and the AI feature. My hack: instead of clicking through PostHog insights, I ran one SQL query that gave every journey count at once, with our team phones and Beka's walk left out. `03-build/analytics/break-readout.md`, `DECISIONS.md`
