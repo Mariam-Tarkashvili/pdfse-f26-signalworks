@@ -85,7 +85,7 @@ Add to `DECISIONS.md`:
 
 ## 8. Who is next
 
-**Our field table as a funnel:** asked 5 · link delivered 5 · opened 5 · did the first step 18 · reached the north star 12
+**Our field table as a funnel:** asked 5 · link delivered 5 · opened 5 (Opened column in `sprint-2.md`) · did the first step and reached the north star: not known per person. PostHog counts 18 people at the first step and 12 at the north star, more than the 5 we sent the link to; who the other 13 are is question 2 in section 5.
 
 | Next person (code name, role) | Channel, and our evidence for it | Sent by | Sent in the lab? |
 |---|---|---|---|
