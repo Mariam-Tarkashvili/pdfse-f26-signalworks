@@ -25,7 +25,7 @@
 
 One line each day it runs: what happened, any case that did not follow the plan.
 
-- Day 1 (Mon 30 Nov): [what happened, the wait you set and where it came from]
+- Day 1 (Mon 30 Nov): no 12:50 update reached `canteen_status`. The live page, checked Tue 1 Dec at 20:10 Tbilisi time, still showed the 18 Nov row (12 minutes, "stuck at the register"). Checked by BR. MT to confirm whether she set the wait anywhere else.
 
 ## Result (filled in when it ends, not before)
 
