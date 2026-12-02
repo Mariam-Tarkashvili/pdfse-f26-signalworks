@@ -26,6 +26,9 @@
 One line each day it runs: what happened, any case that did not follow the plan.
 
 - Day 1 (Mon 30 Nov): no 12:50 update reached `canteen_status`. The live page, checked Tue 1 Dec at 20:10 Tbilisi time, still showed the 18 Nov row (12 minutes, "stuck at the register"). Checked by BR. MT to confirm whether she set the wait anywhere else.
+- Day 1 follow-up (MT): I did not set the wait on Mon 30 Nov, in Neon or anywhere else.
+- Day 2 (Tue 1 Dec): missed. No 12:50 update; MT did not set the wait.
+- Day 3 (Wed 2 Dec): missed. No 12:50 update; MT did not set the wait. MT starts Thu 3 Dec.
 
 ## Result (filled in when it ends, not before)
 
