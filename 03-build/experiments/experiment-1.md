@@ -29,6 +29,7 @@ One line each day it runs: what happened, any case that did not follow the plan.
 - Day 1 follow-up (MT): I did not set the wait on Mon 30 Nov, in Neon or anywhere else.
 - Day 2 (Tue 1 Dec): missed. No 12:50 update; MT did not set the wait.
 - Day 3 (Wed 2 Dec): missed. No 12:50 update; MT did not set the wait. MT starts Thu 3 Dec.
+- Day 4 (Thu 3 Dec): set 2 min, no reason, at 12:38. Source: a friend at the canteen (no line, 2 minutes to the counter). Set by MT.
 
 ## Result (filled in when it ends, not before)
 
