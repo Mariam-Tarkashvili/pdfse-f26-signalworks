@@ -234,6 +234,8 @@ export default function CanteenClient({ minutes, reason, updatedAt, sample }: Pr
           </div>
         )}
       </section>
+        <p style={{ margin: "18px 0 0", fontSize: 12, lineHeight: 1.45, color: "#9aa3ad", textAlign: "center" }}>
+          SignalWorks is a KIU student project. We count visits and go or skip taps without names, to see if this page helps. Questions or deletion: Tarkashvili.Mariam@kiu.edu.ge  </p>
     </>
   );
 }
