@@ -6,7 +6,7 @@
 
 **Question:** Did you decide before tapping, but stop because the result did not match the time you had?
 
-**Answer:** Not yet recorded. Message or call due Sun 29 Nov.
+**Answer:** No reply by Sun 6 Dec.
 
 **What counts cannot explain:** The counts show 18 people saw break fit, while 6 did not complete a go/skip decision. They do not show whether a mismatch stopped the decision or whether the person simply left without deciding.
 

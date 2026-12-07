@@ -6,7 +6,7 @@
 
 **Question:** Did you receive and open the link, or did someone else in your conversation open it on a shared phone?
 
-**Answer:** Not yet recorded. Message or call due Sun 29 Nov.
+**Answer:** No reply by Sun 6 Dec.
 
 **What counts cannot explain:** The readout has 18 opens despite sending the link directly to 5 people. The counts do not distinguish forwarding from an inaccurate team-phone flag or a shared device.
 
