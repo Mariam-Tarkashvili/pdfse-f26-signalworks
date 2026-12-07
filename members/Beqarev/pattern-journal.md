@@ -42,4 +42,16 @@ I wrote `03-build/architecture/architecture.md` for the five-step journey (phone
 
 Production is live at https://pdfse-f26-signalworks-one.vercel.app/canteen (Mariam finished PostHog, Neon, go/skip, deploy). My Week 7 ship work so far: Sprint 2 hours file, UI polish on the live page, and the Lab 7 walk on mobile data still pending with Mariam on Activity. Beyond my lane: writing Homework 2 ship report with commit links. Hack: small UI polish instead of a redesign so the gate walk stays on one screen. Commits `4a690f7`, `cffab4e`.
 
-**DECISIONS.md:** gate line still open until after the production walk / reconcile.
+**DECISIONS.md:** gate line still open until after the production walk / reconcile. (Gate later closed by MT: Wk7 · Gate passed.)
+
+## Week 8 · Counts before conclusions
+
+Started from Mariam's readout drop (18 saw break fit → 12 decided), not from a new feature idea. Froze Experiment 1 before any change: baseline 12 of 18, one hand change (12:50 Neon wait update for 10 weekdays), success/failure/"too few cases" written first (`bd4dd91`). Beyond my lane: named the Lab 9 AI feature (canteen note → minutes + reason, Approve before write), wrote `prompt-v0.md` and the first 13 eval cases, and added the Wk8 AI feature line to `DECISIONS.md`. Hack: used the real Experiment 1 notes later ("no line, 2 minutes…") as case shapes instead of inventing desk notes. `03-build/experiments/experiment-1.md`, `03-build/evals/prompt-v0.md`, `03-build/evals/eval-set.md`
+
+**DECISIONS.md:** Wk8 · AI feature … · owner: BR
+
+## Week 9 · Checks before shipping
+
+Applied Authority before growing the set: position 1 (drafts for a person), who pays (short-break student), three zero-tolerance guards with code/human checks, budgeted 2/20 wording fails. Grew cases to 23 with every required kind, ran prompt-v0 on all of them into `run-1.md`, wrote the Judge rubric after grading the blind ten, and filled Scores (23/23 code and judge on this run). Beyond my lane: kept the Experiment 1 run log honest when Day 1–3 had no 12:50 update, and added the B6 cleanup line so the frozen "will not change" list no longer looks copied from Sakhli. Hack: graded code checks myself from the Facts column in one pass before waiting on LM's blind grades for the agreement recount. Commits `5defbfa`, `6e22c0e`, `2bfdecf`, `db03de5`.
+
+**DECISIONS.md:** Wk8 AI feature line (still the decision this work implements); pivot/persevere Wk9 line is MT's after run 1.
