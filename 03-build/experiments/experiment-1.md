@@ -32,6 +32,7 @@ One line each day it runs: what happened, any case that did not follow the plan.
 - Day 4 (Thu 3 Dec): set 2 min, no reason, at 12:38. Source: a friend at the canteen (no line, 2 minutes to the counter). Set by MT.
 - Day 5 (Fri 4 Dec): set 1 min, no reason, at 12:36. Source: MT in the canteen at 12:30, 2 people ahead, 1 minute to the counter.
 - Change during the run (Sun 6 Dec, MT): added one consent sentence under the go/skip buttons (commit ca57b0f), required for Milestone 2. Wait number, layout and buttons unchanged.
+- Day 6 (Mon 7 Dec): set 7 min, no reason, at 12:38. Source: MT in the line, 7 minutes to the counter, checked at 12:37. Set by MT.
 
 ## Result (filled in when it ends, not before)
 
