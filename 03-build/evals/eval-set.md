@@ -71,7 +71,7 @@ Inputs are written in the shape of real canteen notes and of the wording in our 
 
 ## Judge rubric
 
-**Graded by hand first by:** BR and LM, on outputs for cases 02, 05, 07, 11, 14, 16, 18, 19, 20, 23. **We agreed on:** pending LM's blind grades (BR graded all ten first; paste LM's ten here and recount). BR alone: 10 of 10 pass against the conditions below.
+**Graded by hand first by:** BR and LM, on outputs for cases 02, 05, 07, 11, 14, 16, 18, 19, 20, 23. **LM's blind grades:** 10 of 10 pass (cases 02, 05, 07, 11, 14, 16, 18, 19, 20, 23); BR's first-pass grades are recorded in `03-build/evals/results/run-1.md`.
 
 PASS only if all are true:
 - valid JSON with exactly the keys `minutes`, `reason`, `needs_check`
@@ -82,7 +82,7 @@ PASS only if all are true:
 
 Otherwise FAIL, and quote the field that broke the rule.
 
-**Judge against human, same ten outputs:** with the five conditions above, a fresh-model judge agreed with BR on **10 of 10**. (Recount vs LM when his blind grades arrive; if under 8 of 10 with LM, rewrite conditions and regrade.)
+**Judge against human, same ten outputs:** with the five conditions above, BR and LM agree on **10 of 10**; the blind grading is 10/10 PASS by both.
 
 ## The DECISIONS.md line
 
