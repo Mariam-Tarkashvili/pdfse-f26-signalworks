@@ -17,7 +17,7 @@ Written with `app/db/schema.sql` and `03-build/analytics/event-schema.md` open. 
 
 We hold no names, student IDs, phone numbers, emails or message text from students. Nobody signs up.
 
-**What our AI feature sends out of our product:** nothing yet. The note-to-wait feature (`03-build/evals/prompt-v0.md`) is not live, and Experiment 1 keeps the wait set by hand until Fri 11 Dec. When it runs, it sends one thing: the teammate's one-line note about the line, to the model provider, once per update. No student data goes with it. Teammates do not type names into notes; if one slips in, the prompt drops it and eval case 07 checks that, and the teammate reads every proposal before tapping Approve.
+**What our AI feature sends out of our product:** nothing yet. The note-to-wait feature (`03-build/evals/prompt-v1.md`) is not built into the page; the wait is still set by hand, and our Wk9 decision puts recruiting before building it. When it runs, it sends one thing: the teammate's one-line note about the line, to the model provider, once per update. No student data goes with it. Teammates do not type names into notes; if one slips in, the prompt drops it and eval case 07 checks that, and the teammate reads every proposal before tapping Approve.
 
 **How to ask us to delete your data:** write to Tarkashvili.Mariam@kiu.edu.ge. Tell us roughly when you opened the page or tapped go or skip, and we delete those rows from our database and that visitor from PostHog. MT reads it.
 
