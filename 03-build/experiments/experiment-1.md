@@ -41,6 +41,6 @@ One line each day it runs: what happened, any case that did not follow the plan.
 
 ## Result (filled in when it ends, not before)
 
-**The metric:** [number of decisions out of the first 20 break-fit viewers] · **Which threshold it met:** [success, failure, unclear, or too few cases]
+**The metric:** 1 decision from 2 real people who saw a break fit, not the 20 the rule needs. PostHog SQL, Mon 30 Nov to Fri 11 Dec, internal filter on, decision within 1 hour of first seeing the break fit; read Sat 12 Dec by MT · **Which threshold it met:** too few cases.
 
-**What we did, per the decision rule:** [...] and the `DECISIONS.md` line that records it.
+**What we did, per the decision rule:** the run decided nothing, so we claim nothing about whether a fresh wait makes students decide. The change itself was also weak: the wait was set on 4 of 10 weekdays (Days 4, 5, 6 and 10, Day 10 after lunch), and on Days 9 and 10 heavy snow left almost no one at the canteen. Per the rule, the next task is recruiting (break-readout section 8), not another change. The `DECISIONS.md` line that records it: `Wk9 · Pivot the roadmap: recruiting before features …` (owner MT).
