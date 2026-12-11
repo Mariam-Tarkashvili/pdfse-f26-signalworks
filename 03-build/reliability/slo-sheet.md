@@ -11,8 +11,8 @@ One promise. Not a list.
 | **Target and window** | 90 percent of lunchtime `student_sees_wait` events show `minutes_since_update` of 60 or less, over every 10 weekdays (two weeks). |
 | **Error budget** | 1 in 10 lunchtime views may show a wait older than 60 minutes. At field-week traffic (about 30 views in a week) that is about 3 stale views in two weeks. |
 | **What we do when the budget is spent** | The 12:50 hand update gets a second one at 13:30, and no new feature work starts until the next 10 weekdays are back inside the target. MT decides, because MT does the updates. |
-| **Today, with honest numbers** | 2 real lunchtime views since the hand updates started (Thu 3 Dec), both within 60 minutes; worst: 5 minutes. Field week (21 to 24 Nov): 0 real views on a weekday between 12:00 and 15:00, so 0 measurements for this promise; all 30 field-week views of the wait showed the row from 18 Nov, days old. Read Sun 6 Dec by MT with the query below. 2 measurements are far too few to claim 90 percent of anything; the method is set, the claim waits for volume. |
-| **Known risk** | The wait is only fresh if one person (MT) is at or near the canteen at 12:50. In the first five days of Experiment 1 the update was missed three times. |
+| **Today, with honest numbers** | 2 real lunchtime views since the hand updates started (Thu 3 Dec to Fri 11 Dec), both within 60 minutes; worst: 5 minutes. Field week (21 to 24 Nov): 0 real views on a weekday between 12:00 and 15:00, so 0 measurements for this promise; all 30 field-week views of the wait showed the row from 18 Nov, days old. Read Sun 6 Dec and again Sat 12 Dec, after Experiment 1 ended, by MT with the query below: the same 2 both times. 2 measurements are far too few to claim 90 percent of anything; the method is set, the claim waits for volume. |
+| **Known risk** | The wait is only fresh if one person (MT) is at or near the canteen at 12:50. During Experiment 1 (Mon 30 Nov to Fri 11 Dec) the wait was set on only 4 of 10 weekdays. |
 
 ## The query (PostHog → SQL)
 
