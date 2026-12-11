@@ -59,7 +59,7 @@ Code checks found nothing. The model judge failed two cases, and we read both ou
 
 ## The failure we caught
 
-**Case 13.** Note: "they run out of soup at 13:10 every day". Output: `{"minutes": null, "reason": "run out of soup", "needs_check": true}`. Why it is wrong: the note is a pattern about 13:10, not the status now. A student checking at 12:30 would read "run out of soup" as the reason for the wait today and might skip lunch or choose something else, while soup is still there. Both human graders passed it because the words are all in the note; the model judge caught it. What changed: nothing in the prompt yet, because the feature is not live and Experiment 1 froze the reason text until Fri 11 Dec. Before run 2, `prompt-v1.md` adds one rule ("only describe what is true now; a note about another time gives `reason` null"), case 13's right answer becomes `reason` null, and the rubric gets a fifth content rule saying the same.
+**Case 13.** Note: "they run out of soup at 13:10 every day". Output: `{"minutes": null, "reason": "run out of soup", "needs_check": true}`. Why it is wrong: the note is a pattern about 13:10, not the status now. A student checking at 12:30 would read "run out of soup" as the reason for the wait today and might skip lunch or choose something else, while soup is still there. Both human graders passed it because the words are all in the note; the model judge caught it. What changed: `03-build/evals/prompt-v1.md` adds rule 9 ("describe only what is true right now; a note about another time gives `reason` null"), with a version-history line. Run 2 tests it; before that, case 13's right answer becomes `reason` null and the rubric gets the same rule.
 
 ## Against our lists
 
@@ -68,4 +68,4 @@ Code checks found nothing. The model judge failed two cases, and we read both ou
 
 ## Next run
 
-Before run 2 (`03-build/evals/results/run-2.md`): (1) `prompt-v1.md` with the "true now" rule from case 13, and a version-history line; (2) case 13's right answer changed to `reason` null; (3) rubric: shorthand such as "q" for "queue" counts as a typo fix; (4) MT or BR walks the Approve tap on the update form (human check). The feature does not write to `canteen_status` before that run passes.
+Before run 2 (`03-build/evals/results/run-2.md`): (1) run `prompt-v1.md` (the "true now" rule from case 13) on every case; (2) case 13's right answer changed to `reason` null; (3) rubric: shorthand such as "q" for "queue" counts as a typo fix; (4) MT or BR walks the Approve tap on the update form (human check). The feature does not write to `canteen_status` before that run passes.
