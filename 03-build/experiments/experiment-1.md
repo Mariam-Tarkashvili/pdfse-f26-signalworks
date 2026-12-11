@@ -34,6 +34,10 @@ One line each day it runs: what happened, any case that did not follow the plan.
 - Change during the run (Sun 6 Dec, MT): added one consent sentence under the go/skip buttons (commit ca57b0f), required for Milestone 2. Wait number, layout and buttons unchanged.
 - Day 6 (Mon 7 Dec): set 7 min, no reason, at 12:38. Source: MT in the line, 7 minutes to the counter, checked at 12:37. Set by MT.
 - Cleanup note (Mon 7 Dec, BR): the frozen "will not change" list still says "the guest and host pages, S4b guest email" (left from the Sakhli template). We only have `/canteen`; those products do not exist in this repo. List treated as: do not change the canteen page layout/copy, break-fit, go/skip, or reason text while the experiment runs.
+- Day 7 (Tue 8 Dec): missed. No update; MT had no access to a laptop.
+- Day 8 (Wed 9 Dec): missed. No update; MT had no access to a laptop.
+- Day 9 (Thu 10 Dec): not set. MT in the canteen at about 12:30: 1 to 2 people, no line (heavy snow, fewer students on campus).
+- Day 10 (Fri 11 Dec): set 1 min, no reason, at 13:00. Source: MT in the canteen at about 12:30: 1 to 2 people, no line (heavy snow). Set late, after lunch.
 
 ## Result (filled in when it ends, not before)
 
