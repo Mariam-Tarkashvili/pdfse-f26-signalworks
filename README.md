@@ -9,7 +9,7 @@
 | Board | https://github.com/users/Mariam-Tarkashvili/projects/2 |
 | Live product | https://pdfse-f26-signalworks-one.vercel.app/canteen |
 | Analytics dashboard (PostHog) | https://eu.posthog.com/shared/qUv2Evycr4BxigNgbQ6Ns3YspoJKhQ |
-| 12-month model | coming Week 12 |
+| 12-month model | [model-12-month.xlsx](04-gtm/financials/model-12-month.xlsx) · [model-12-month.csv](04-gtm/financials/model-12-month.csv) |
 | Pitch deck | coming Week 13 |
 | One-pager | coming Week 15 | 
 
