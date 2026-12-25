@@ -1,86 +1,84 @@
 # Unit economics
 
-Labels used in this file: **observed** (it happened and you counted it), **decided** (you chose it), **guessed** (nobody has seen it yet).
+Labels used in this file: **observed** (it happened and we counted it), **decided** (we chose it), **guessed** (nobody has seen it yet). The model is `04-gtm/financials/model-12-month.csv`; the sheet link is in the README.
 
 ## 1. What we believed (pause 1, pasted unchanged)
 
-| | Our gut number |
-|---|---|
-| Cost to get one person using it | 140 GEL (Luka Mekoshvili; guessed) |
-| What they would pay per month | 120 GEL (Luka Mekoshvili; guessed) |
-| How many months they would stay | 2 months (Luka Mekoshvili; guessed) |
-| The one we were least sure of | Customer retention, represented by months stayed; Luka gave no other team values in this checkout |
-
-Mariam and Beka's gut numbers are not present in the repository or this workspace; they must not be inferred.
+| | MT | BR | LM |
+|---|---|---|---|
+| Cost to get one person using it | 0 to 1 GEL | 0 GEL | 140 GEL |
+| What they would pay per month | 0.05 GEL ("nothing really") | 1 GEL | 120 GEL |
+| How many months they would stay | During their studies at KIU, so it varies | 4 | 2 |
+| The one we were least sure of | The price: "I wouldn't pay for this, but it would be super nice to have" | The price: we have never asked anyone to pay | Retention: the product has not been watched over months |
 
 ## 2. What one active user cost us
 
 | | Amount |
 |---|---|
-| Hours spent getting people to use it: Luka Mekoshvili reported 15 hours for field-week links, canteen, setup, messages and interviews | 15 hours x 15 GEL guessed hourly rate = 225 GEL |
-| Cash spent: Luka Mekoshvili reported | 40 GEL, observed/self-reported |
-| **Total known Luka cost** | 265 GEL (225 guessed labor + 40 observed cash) |
-| People reached (given a working link or account): field-week table | 5 people, observed |
-| Active users (used it for its purpose at least once): `student_makes_lunch_decision` | 12 people, observed 21–25 November 2026 |
-| **Cost per active user** | 265 / 12 = 22.08 GEL, guessed because the 15 GEL hourly rate is a guess and team hours/cash are incomplete |
+| Hours spent getting people to use it: MT 1.1 (group chats, telling people in person, wait updates for Experiment 1), BR 1.5 (messaging field-week people, reminding them to open the link), LM 15 (field-week links, canteen, setup, messages and interviews) | 17.6 hours x 15 GEL = 264 GEL |
+| Cash spent: LM 40 GEL, MT 0, BR 0 | 40 GEL |
+| **Total spent** | **304 GEL** |
+| People reached (opened `/canteen`, team phones filtered out), 21 Nov to 20 Dec 2026, PostHog | 25 |
+| Active users (tapped go or skip at least once, `student_makes_lunch_decision`), same window | 17 |
+| **Cost per active user** | **304 / 17 = 17.9 GEL**, observed |
+
+The hourly rate, 15 GEL, is the course's rate for a founder hour (decided). Hours are as each of us reported them; LM's include interviews, so the cost may be a little high. Only counting cash, it would read 40 GEL in total: wrong by a factor of more than seven.
 
 ## 3. Our inputs, labelled
 
 | Input | Value | Label | If observed: how many, and when. If guessed: why this number |
 |---|---|---|---|
-| Reach: new people per month | 5 | guessed | Field-week reached 5 people, but no monthly run rate has been observed |
-| Cost to reach one person, GEL | 140 | guessed | Luka Mekoshvili's Week 10 gut estimate |
-| Activate: share who become active | 0.667 | observed | 12 of 18 people reached the north-star decision step 21–25 November 2026 |
-| Pay: share of active users who pay | 0.667 | observed | 2 of 3 completed priced asks gave a February 2027 pay date as of 22 December 2026 |
-| Price per month, GEL | 1 | decided | Committed in `04-gtm/pricing-test.md`; 1 GEL/month |
-| Cost to serve one customer per month, GEL | 0.10 | guessed | Modest hosting and handling allowance; no measured per-customer cost |
-| Leave: share of paying customers who leave each month | 0.50 | guessed | Luka's 2-month gut retention implies 50% monthly leave |
+| Reach: new people per month | 25 | observed | 25 real people opened `/canteen`, 21 Nov to 20 Dec 2026 (PostHog, team filtered out) |
+| Cost to reach one person, GEL | 12.16 | observed | 304 GEL for 25 people reached (section 2) |
+| Activate: share who become active | 0.68 | observed | 17 of 25 people reached tapped go or skip, 21 Nov to 20 Dec 2026 |
+| Pay: share of active users who pay | 0.67 | observed | 2 of 3 students asked gave a February 2027 date to pay 1 GEL (`04-gtm/pricing-test.md`, 22 Dec 2026). Dates, not payments: nobody has paid yet, and 3 is a small number |
+| Price per month, GEL | 1 | decided | The price in `04-gtm/pricing-test.md`. Nobody has paid it yet |
+| Cost to serve one customer per month, GEL | 0.10 | guessed | Hosting is on free tiers (Vercel, Neon, PostHog). This leaves out the teammate who sets the wait by hand every weekday |
+| Leave: share of paying customers who leave each month | 0.25 | guessed | About 4 months, one semester (BR's gut number). Students stop needing it in exam breaks and summer; the product is weeks old |
 
-Guesses counted: 4 of 7 (reach, cost to reach, cost to serve, leave).
+Guesses counted: 2 of 7 (cost to serve, leave).
 
 ## 4. One customer
 
 | Result | How | Value | Label |
 |---|---|---|---|
 | Margin per month | price minus cost to serve | 0.90 GEL | guessed |
-| Months a customer stays | 1 divided by Leave | 2 months | guessed |
-| Lifetime value (LTV) | margin x months | 1.80 GEL | guessed |
-| Cost per paying customer (CAC) | cost to reach one, divided by (Activate x Pay) | 314.49 GEL | guessed |
-| LTV to CAC | LTV divided by CAC | 0.006 to 1 | guessed |
-| Payback, in months | CAC divided by margin | 349.43 months | guessed |
+| Months a customer stays | 1 divided by Leave | 4 months | guessed |
+| Lifetime value (LTV) | margin x months | 3.60 GEL | guessed |
+| Cost per paying customer (CAC) | cost to reach one, divided by (Activate x Pay) | 26.69 GEL | observed inputs, small numbers |
+| LTV to CAC | LTV divided by CAC | 0.13 to 1 | guessed |
+| Payback, in months | CAC divided by margin | 29.7 months | guessed |
 
-What changed from section 1, in one sentence: Luka's 140 GEL CAC gut is reduced to 314.49 GEL in this model only after the 66.7% activation and 66.7% observed pay evidence are applied.
+What changed from section 1, in one sentence: our gut said getting a student costs 0 to 140 GEL; counted, it is 17.9 GEL per active student and 26.69 GEL per paying one, and at 1 GEL a month a student never pays that back.
 
 ## 5. The kill assumption
 
 | The guess | Worst value we could plausibly see | LTV to CAC then |
 |---|---|---|
-| Cost to reach one person | 280 GEL | 0.0029 to 1 |
-| Activate share | 0.20 | 0.0017 to 1 |
-| Pay share | 0.10 | 0.0009 to 1 |
-| Price per month | 0.50 GEL | 0.0025 to 1 |
-| Cost to serve per month | 0.90 GEL | 0.0006 to 1 |
-| Monthly leave share | 1.00 | 0.0029 to 1 |
+| Cost to reach one person | 24.32 GEL (twice the hours) | 0.07 to 1 |
+| Activate share | 0.33 (1 in 3) | 0.07 to 1 |
+| Pay share | 0.20 (1 of 5 keeps the date) | 0.04 to 1 |
+| Cost to serve per month | 1.20 GEL (the hand update: about 10 minutes a weekday, about 55 GEL a month of our time, shared by about 45 paying students in month 12) | below 0: we lose money on every student, every month |
+| Monthly leave share | 0.50 (2 months, LM's gut) | 0.07 to 1 |
 
-**The business fails if:** the cost to serve one paying student reaches 0.90 GEL per month and leaves the company unable to recover acquisition cost.
-**We will know by:** 11 February 2027, the first dated commitment, or by observing actual monthly service cost before then.
+At today's numbers we are already under 1 to 1 (0.13). Cost to serve is the one row that turns each student into a loss every month, the MoviePass shape: the more students, the more update hours.
+
+**The business fails if:** the cost to serve one paying student reaches 0.90 GEL per month, because the margin, lifetime value and LTV-to-CAC ratio become too small to recover acquisition cost.
+**We will know by:** 11 February 2027, the first stated payment date, or by observing actual monthly cost to serve.
 **Who finds out:** LM
-**Our counter-move, if we have one:** keep the test price unchanged and measure actual hosting, support and data cost per paying customer before recruiting more.
+**Our counter-move, if we have one:** the wait has to come from someone who is at the canteen anyway (canteen staff, or the AI note feature with staff approving), not from a teammate walking over; if that cannot happen, the student should not be the one who pays.
 
 ## 6. The investor's three questions
 
 | The cell they will push on | Our answer: "It is a guess. We find out by ___, by ___." |
 |---|---|
-| Cost to reach one person | It is a guess. We find out by counting team outreach time and cash per paying customer, by 11 February 2027. |
-| Pay share | It is observed for 3 completed asks, but only 2 of 5 people have been asked. We find out by completing all five asks, by 24 December 2026. |
-| Cost to serve | It is a guess. We find out by measuring hosting, model/API and support cost per paying student, by 11 February 2027. |
+| Pay share | It is 2 dated commitments out of 3 asks, not payments. We find out by asking the last two of our five and seeing who pays on their date, by 11 February 2027. |
+| Cost to serve | It is a guess, and it leaves out our own update time. We find out by logging every minute spent setting the wait for four weeks, by 31 January 2027. |
+| Leave | It is a guess: the product is weeks old. We find out by counting how many of February's payers pay again in March, by 31 March 2027. |
 
-Default alive or default dead, on today's costs and today's revenue: dead on the model's 0.006-to-1 LTV/CAC result, because modeled lifetime value is far below acquisition cost.
-The question we could not answer in the lab: How much does it actually cost to serve one paying student per month? LM will answer it from measured hosting, API and support records.
+Default alive or default dead, on today's costs and today's revenue: dead. Every month we spend about 304 GEL of time and cash reaching 25 people and earn about 11 GEL in month one.
+The question we could not answer in the lab: who could set the wait every weekday without it costing us an hour of our own time? MT asks the canteen staff.
 
 ## 7. One salary
 
-One modest salary for a year: unknown; no team salary number was provided.
-What one customer brings in a year, after the cost of serving them: 10.80 GEL, guessed.
-Customers needed to pay one person: unknown until a salary is decided.
-Customers like this that exist and that we can reach: unknown; no validated addressable-customer count is in the repository.
+One modest salary for a year: 30,000 GEL (2,500 GEL a month, decided). What one customer brings in a year, after the cost of serving them: 3.60 GEL (0.90 GEL a month for 4 months). Customers needed to pay one person: about 8,300 paying students, every year. Customers like this that exist and that we can reach: KIU has about 1,500 students in total (Wikipedia, "Students: 1500+", checked 25 Dec 2026), and only some eat at the canteen. Even if every one of them paid for 4 months, that is about 5,400 GEL a year (1,500 x 3.60), under a fifth of one salary: the student cannot be the only payer.
