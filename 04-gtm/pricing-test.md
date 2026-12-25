@@ -51,4 +51,4 @@ If it fails: we do not lower the price. BR, MT or LM asks each person who said n
 | CS-Y2b | Tuesday, 22 December 2026 | Replied with a February 2027 pay date. | "yes no problem, February 11th" |
 | MGT-Y2 | not yet asked | | |
 
-Result against section 5: success. 3 of 5 asked. 2 of those 3 gave a February 2027 date (KIU-1 and CS-Y2b). CS-Y2 is a no. The test has met the rule of 2 or more of 5 dated commitments; price stays 1 GEL a month. Still waiting on MT (KIU-2) and LM (MGT-Y2).
+Result against section 5: success. 4 of 5 asked. 2 of those 4 gave a February 2027 date (KIU-1 and CS-Y2b). CS-Y2 said no; KIU-2 said "yes sure" with no date, which counts as no. The test met the rule of 2 or more of 5 dated commitments; price stays 1 GEL a month. The real test is 5 and 11 February 2027: a date is not a payment. MGT-Y2 was not asked, because the third completed ask was already reached.
