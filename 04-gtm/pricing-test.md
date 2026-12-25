@@ -47,7 +47,7 @@ If it fails: we do not lower the price. BR, MT or LM asks each person who said n
 |---|---|---|---|
 | CS-Y2 | Tuesday | Replied no. No pay date. | "No." |
 | KIU-1 | Tuesday | Replied with a February 2027 pay date. | "February 5, 2027." |
-| KIU-2 | not yet asked | | |
+| KIU-2 | Friday, 25 December 2026 | Replied yes, but gave no date. Counts as no (section 4). MT's note: it read as politeness; 1 GEL may be too small to say no to. | "yes sure" |
 | CS-Y2b | Tuesday, 22 December 2026 | Replied with a February 2027 pay date. | "yes no problem, February 11th" |
 | MGT-Y2 | not yet asked | | |
 
