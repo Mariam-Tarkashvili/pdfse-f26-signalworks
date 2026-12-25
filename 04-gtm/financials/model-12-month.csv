@@ -1,0 +1,39 @@
+12-month model: SignalWorks (KIU canteen wait),,,,,,,,,,,,,
+"Fill in the yellow cells only. Everything else is a formula. Label every input: observed, decided or guessed.",,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Input,Value,Label,"If observed: how many, and when. If guessed: why this number",Worst value you could plausibly see,LTV to CAC if only this changes,,,,,,,,
+REACH: new people reached each month,25,observed,"25 real people opened /canteen, 21 Nov to 20 Dec 2026 (PostHog, team phones filtered out), read 6 Dec and 20 Dec by MT",,,,,,,,,,
+"Cost to reach one person, GEL (hours x your hourly rate, plus cash, divided by people reached)",12.16,observed,"304 GEL (17.6 h x 15 GEL = 264, plus 40 GEL cash) for 25 people reached. Hours as each of us reported them: MT 1.1, BR 1.5, LM 15 (LM's include interviews)",24.32,0.0674407894736842,,,,,,,,
+ACTIVATE: share of people reached who become active,68%,observed,"17 of 25 people reached tapped go or skip at least once, 21 Nov to 20 Dec 2026 (PostHog)",33%,0.0654572368421053,,,,,,,,
+PAY: share of active users who pay,67%,observed,"2 of 3 students asked gave a February 2027 date to pay 1 GEL (pricing test, 22 Dec 2026). Dates, not payments: nobody has paid yet",20%,0.0402631578947369,,,,,,,,
+"PRICE: what one paying customer pays per month, GEL",1,decided,"1 GEL a month, the price in 04-gtm/pricing-test.md. Nobody has paid it yet",,,,,,,,,,
+"Cost to serve one paying customer per month, GEL",0.1,guessed,"Hosting is on free tiers (Vercel, Neon, PostHog). Does not count the teammate who sets the wait by hand each weekday",1.2,-0.0299736842105263,,,,,,,,
+LEAVE: share of paying customers who leave each month,25%,guessed,About 4 months: one semester (BR gut number). Students stop needing it in exam breaks and summer. Product is weeks old,50%,0.0674407894736842,,,,,,,,
+,,,,,,,,,,,,,
+One customer,,,,,,,,,,,,,
+"Margin per customer per month, GEL (price minus cost to serve)",0.9,,,,,,,,,,,,
+Average months a customer stays (1 divided by LEAVE),4,,,,,,,,,,,,
+"Lifetime value, GEL (margin x months)",3.6,,,,,,,,,,,,
+"Cost to get one paying customer, GEL (CAC)",26.6900790166813,,,,,,,,,,,,
+LTV to CAC,0.134881578947368,,,,,,,,,,,,
+Payback: months until a customer repays what they cost,29.6556433518681,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Kill assumption,,,,,,,,,,,,,
+The business fails if:,"The cost to serve one paying student reaches 0.90 GEL per month, because the margin, lifetime value and LTV-to-CAC ratio become too small to recover acquisition cost.",,,,,,,,,,,,
+We will know by:,"11 February 2027, the first stated payment date, or by observing actual monthly cost to serve.",,,,,,,,,,,,
+Who finds out (initials):,LM,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Month,1,2,3,4,5,6,7,8,9,10,11,12,Year
+REACH: people reached,25,25,25,25,25,25,25,25,25,25,25,25,300
+ACTIVATE: new active users,17,17,17,17,17,17,17,17,17,17,17,17,204
+PAY: new paying customers,11.39,11.39,11.39,11.39,11.39,11.39,11.39,11.39,11.39,11.39,11.39,11.39,136.68
+Paying customers at the start of the month,0,11.39,19.9325,26.339375,31.14453125,34.7483984375,37.451298828125,39.4784741210938,40.9988555908203,42.1391416931152,42.9943562698364,43.6357672023773,
+LEAVE: customers who leave,0,2.8475,4.983125,6.58484375,7.7861328125,8.687099609375,9.36282470703125,9.86961853027344,10.2497138977051,10.5347854232788,10.7485890674591,10.9089418005943,92.563174598217
+Paying customers at the end of the month,11.39,19.9325,26.339375,31.14453125,34.7483984375,37.451298828125,39.4784741210938,40.9988555908203,42.1391416931152,42.9943562698364,43.6357672023773,44.116825401783,
+"PRICE: revenue, GEL",11.39,19.9325,26.339375,31.14453125,34.7483984375,37.451298828125,39.4784741210938,40.9988555908203,42.1391416931152,42.9943562698364,43.6357672023773,44.116825401783,414.369523794651
+"Cost to serve, GEL",1.139,1.99325,2.6339375,3.114453125,3.47483984375,3.7451298828125,3.94784741210938,4.09988555908203,4.21391416931152,4.29943562698364,4.36357672023773,4.4116825401783,41.4369523794651
+"Spent on reaching people, GEL",304,304,304,304,304,304,304,304,304,304,304,304,3648
+"Net for the month, GEL",-293.749,-286.06075,-280.2945625,-275.969921875,-272.72644140625,-270.293831054688,-268.469373291016,-267.101029968262,-266.074772476196,-265.305079357147,-264.72780951786,-264.294857138395,-3275.06742858481
+"Running total, GEL",-293.749,-579.80975,-860.1043125,-1136.074234375,-1408.80067578125,-1679.09450683594,-1947.56388012695,-2214.66491009522,-2480.73968257141,-2746.04476192856,-3010.77257144642,-3275.06742858481,
+,,,,,,,,,,,,,
+"Reading it: the Running total row is cash plus your own hours at the rate you chose. If it never turns upward, find the input that would change that.",,,,,,,,,,,,,
